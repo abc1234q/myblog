@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文章列表 - 晓豪Blog</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-bar">
+            <a href="index.html" class="logo">晓豪<span>Blog</span></a>
+            <button class="nav-toggle" aria-label="菜单">☰</button>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="article.html" class="active">文章</a></li>
+                    <li><a href="about.html">关于我</a></li>
+                    <li><a href="calculator.html">计算器</a></li>
+                    <li><a href="login.html">管理员登录</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-banner">
+            <h1>文章列表</h1>
+            <p>共 8 篇文章，涵盖 HTML、CSS、JavaScript 与学习随笔。</p>
+        </section>
+
+        <div class="article-layout">
+            <!-- 分类锚点导航 -->
+            <aside class="widget anchor-nav">
+                <h3>文章分类</h3>
+                <ul class="category-list">
+                    <li><a href="#js">JavaScript 专区</a></li>
+                    <li><a href="#css">CSS 布局专区</a></li>
+                    <li><a href="#life">学习随笔</a></li>
+                </ul>
+                <h3 style="margin-top:20px;">热门排行</h3>
+                <ol class="rank-list">
+                    <li>DOM 操作入门小结</li>
+                    <li>Flex 与 Grid 怎么选</li>
+                    <li>响应式适配实践</li>
+                </ol>
+                <h3 style="margin-top:20px;">名词解释</h3>
+                <dl>
+                    <dt><strong>DOM</strong></dt>
+                    <dd>文档对象模型，把 HTML 文档抽象成可操作的节点树。</dd>
+                    <dt><strong>Flex</strong></dt>
+                    <dd>一维弹性布局，适合导航、工具栏等线性排列。</dd>
+                </dl>
+            </aside>
+
+            <div>
+                <section class="content-card" id="all">
+                    <h2>全部文章数据</h2>
+                    <table class="data-table">
+                        <caption>表 2-1 博客文章信息表</caption>
+                        <thead>
+                            <tr>
+                                <th rowspan="2">编号</th>
+                                <th colspan="3">文章信息</th>
+                                <th colspan="2">发布数据</th>
+                            </tr>
+                            <tr>
+                                <th>标题</th>
+                                <th>分类</th>
+                                <th>作者</th>
+                                <th>发布日期</th>
+                                <th>浏览量</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td style="text-align:left;"><a href="article-detail.html">JavaScript DOM 操作入门小结</a></td>
+                                <td>JavaScript</td>
+                                <td>章晓豪</td>
+                                <td><time datetime="2026-12-10">2026-12-10</time></td>
+                                <td>1286</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td style="text-align:left;"><a href="article-detail.html">Flex 与 Grid 布局到底怎么选</a></td>
+                                <td>CSS</td>
+                                <td>章晓豪</td>
+                                <td><time datetime="2026-12-05">2026-12-05</time></td>
+                                <td>982</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td style="text-align:left;"><a href="article-detail.html">移动端响应式适配实践</a></td>
+                                <td>CSS</td>
+                                <td>章晓豪</td>
+                                <td><time datetime="2026-11-28">2026-11-28</time></td>
+                                <td>764</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td style="text-align:left;"><a href="article-detail.html">表单校验与字数统计实现</a></td>
+                                <td>JavaScript</td>
+                                <td>章晓豪</td>
+                                <td><time datetime="2026-11-20">2026-11-20</time></td>
+                                <td>655</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td style="text-align:left;"><a href="article-detail.html">语义化标签使用心得</a></td>
+                                <td>HTML5</td>
+                                <td>章晓豪</td>
+                                <td><time datetime="2026-11-12">2026-11-12</time></td>
+                                <td>512</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td style="text-align:left;"><a href="article-detail.html">期末复习计划与时间安排</a></td>
+                                <td>随笔</td>
+                                <td>章晓豪</td>
+                                <td><time datetime="2026-11-01">2026-11-01</time></td>
+                                <td>430</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section class="content-card" id="js">
+                    <h2>JavaScript 专区</h2>
+                    <ul>
+                        <li><a href="article-detail.html">DOM 操作入门小结：getElementById 与事件绑定</a></li>
+                        <li><a href="article-detail.html">表单校验、定时器与复选框批量操作</a></li>
+                    </ul>
+                </section>
+
+                <section class="content-card" id="css">
+                    <h2>CSS 布局专区</h2>
+                    <ul>
+                        <li><a href="article-detail.html">盒子模型与圆角阴影卡片</a></li>
+                        <li><a href="article-detail.html">Flex 导航栏与 Grid 后台仪表盘</a></li>
+                    </ul>
+                </section>
+
+                <section class="content-card" id="life">
+                    <h2>学习随笔</h2>
+                    <ul>
+                        <li><a href="article-detail.html">期末大作业开发记录与踩坑总结</a></li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div><h3>晓豪 Blog</h3><p>记录前端学习路上的每一步。</p></div>
+            <div><h3>友情链接</h3><p><a href="https://developer.mozilla.org/zh-CN/" target="_blank" rel="noopener">MDN Web 文档</a></p></div>
+            <div><h3>管理入口</h3><p><a href="login.html">管理员登录</a></p><p><a href="admin.html">后台管理</a></p></div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 章晓豪 24010101148 · 《Web前端开发》期末大作业</p>
+        </div>
+    </footer>
+
+    <button class="back-top" aria-label="返回顶部">↑</button>
+    <script src="js/main.js" defer></script>
+</body>
+</html>

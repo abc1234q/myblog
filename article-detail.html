@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript DOM 操作入门小结 - 晓豪Blog</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-bar">
+            <a href="index.html" class="logo">晓豪<span>Blog</span></a>
+            <button class="nav-toggle" aria-label="菜单">☰</button>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="article.html">文章</a></li>
+                    <li><a href="about.html">关于我</a></li>
+                    <li><a href="calculator.html">计算器</a></li>
+                    <li><a href="login.html">管理员登录</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="article-detail">
+            <h1>JavaScript DOM 操作入门小结</h1>
+            <div class="article-info">
+                作者：章晓豪 ·
+                发布于 <time datetime="2026-12-10">2026 年 12 月 10 日</time> ·
+                来源：<cite>晓豪的前端学习笔记</cite> ·
+                关键词：<mark>DOM</mark>、事件、表单
+            </div>
+
+            <details class="summary-box">
+                <summary>文章摘要（点击展开 / 收起）</summary>
+                <p style="text-indent:0;">本文总结了使用原生 JavaScript 获取元素、修改内容、绑定事件以及操作表单控件的基本方法，并结合博客登录页与后台批量选择给出示例。</p>
+            </details>
+
+            <figure class="float-figure">
+                <img src="assets/images/post1.svg" alt="DOM 树结构示意图">
+                <figcaption>图 1 DOM 把网页抽象成节点树</figcaption>
+            </figure>
+
+            <p>DOM（文档对象模型）把一份 HTML 文档抽象成一棵由节点组成的树。JavaScript 可以通过 <mark>getElementById</mark>、<mark>getElementsByName</mark> 等方法找到节点，再修改它的文本、样式或属性。</p>
+
+            <p>修改纯文本时优先使用 <strong>textContent</strong>，它不会把字符串当作 HTML 解析，因而更安全；只有在确实需要插入标签时才使用 <em>innerHTML</em>。</p>
+
+            <blockquote>
+                <p>提示：获取元素后先判断是否为 null，再绑定事件，可以避免“Cannot read properties of null”这类报错。</p>
+            </blockquote>
+
+            <h2>一、获取元素与绑定事件</h2>
+            <p>下面的代码在按钮被点击时读取输入框内容，并把结果显示到页面上，完整体现了“获取元素—监听事件—操作 DOM”的流程。</p>
+
+            <pre style="background:#0b1020;color:#e5e7eb;padding:18px 20px;border-radius:12px;overflow-x:auto;font-size:14px;line-height:1.7;"><code>const btn = document.getElementById('submitBtn');
+btn.addEventListener('click', () =&gt; {
+    const name = document.getElementById('username').value.trim();
+    if (name === '') {
+        alert('用户名不能为空');
+        return;
+    }
+    document.getElementById('tip').textContent = '你好，' + name;
+});</code></pre>
+
+            <h2>二、音频播放控制</h2>
+            <p>可以使用 <strong>audio</strong> 标签嵌入音频，并通过 JavaScript 调用 <cite>play()</cite> 与 <cite>pause()</cite> 方法实现自定义播放按钮。</p>
+
+            <div class="media-box">
+                <strong>学习音频：前端学习方法分享（演示音频）</strong>
+                <audio id="audioPlayer" controls preload="metadata">
+                    <source src="assets/media/intro.mp3" type="audio/mpeg">
+                    <source src="assets/media/intro.wav" type="audio/wav">
+                    您的浏览器不支持 audio 标签。
+                </audio>
+                <div class="media-controls">
+                    <button id="audioToggle" class="btn btn-sm" type="button">播放</button>
+                    <label class="volume-line">音量
+                        <input type="range" id="volumeRange" min="0" max="100" value="80">
+                    </label>
+                </div>
+            </div>
+
+            <div class="media-box">
+                <strong>演示视频：页面效果录屏占位</strong>
+                <video controls poster="assets/images/poster.svg" preload="metadata">
+                    <source src="assets/media/intro.mp4" type="video/mp4">
+                    <source src="assets/media/intro.webm" type="video/webm">
+                    您的浏览器不支持 video 标签。
+                </video>
+            </div>
+
+            <h2>三、小结</h2>
+            <p>DOM 操作的核心是“先选中节点，再响应事件，最后更新视图”。配合表单校验与定时器，可以完成大多数静态页面的交互需求。后续还需要在实际项目中继续练习事件委托与节点动态创建。</p>
+
+            <p style="text-indent:0;margin-top:30px;">
+                <a href="article.html" class="btn btn-ghost">← 返回文章列表</a>
+                <a href="index.html" class="btn">回到首页</a>
+            </p>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div><h3>晓豪 Blog</h3><p>记录前端学习路上的每一步。</p></div>
+            <div><h3>管理入口</h3><p><a href="login.html">管理员登录</a></p><p><a href="admin.html">后台管理</a></p></div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 章晓豪 24010101148 · 《Web前端开发》期末大作业</p>
+        </div>
+    </footer>
+
+    <button class="back-top" aria-label="返回顶部">↑</button>
+    <script src="js/main.js" defer></script>
+</body>
+</html>

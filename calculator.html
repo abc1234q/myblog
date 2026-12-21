@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>简易计算器（自选页面） - 晓豪Blog</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-bar">
+            <a href="index.html" class="logo">晓豪<span>Blog</span></a>
+            <button class="nav-toggle" aria-label="菜单">☰</button>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="article.html">文章</a></li>
+                    <li><a href="about.html">关于我</a></li>
+                    <li><a href="calculator.html" class="active">计算器</a></li>
+                    <li><a href="login.html">管理员登录</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-banner">
+            <h1>简易计算器</h1>
+            <p>期末大作业自选页面 · 支持四则运算、连续计算、键盘输入与历史记录。</p>
+        </section>
+
+        <div class="calc-wrap">
+            <div class="calculator">
+                <div class="calc-screen">
+                    <div id="calcHistory" class="calc-history"></div>
+                    <div id="calcDisplay" class="calc-display">0</div>
+                </div>
+                <div class="calc-keys">
+                    <button class="fn" data-action="clear">C</button>
+                    <button class="fn" data-action="sign">±</button>
+                    <button class="fn" data-action="percent">%</button>
+                    <button class="op" data-action="operator" data-value="/">÷</button>
+
+                    <button data-value="7">7</button>
+                    <button data-value="8">8</button>
+                    <button data-value="9">9</button>
+                    <button class="op" data-action="operator" data-value="*">×</button>
+
+                    <button data-value="4">4</button>
+                    <button data-value="5">5</button>
+                    <button data-value="6">6</button>
+                    <button class="op" data-action="operator" data-value="-">−</button>
+
+                    <button data-value="1">1</button>
+                    <button data-value="2">2</button>
+                    <button data-value="3">3</button>
+                    <button class="op" data-action="operator" data-value="+">+</button>
+
+                    <button class="zero" data-value="0">0</button>
+                    <button data-value=".">.</button>
+                    <button class="equals" data-action="equals">=</button>
+
+                    <button class="fn" data-action="delete" style="grid-column:span 4;">删除末位（⌫）</button>
+                </div>
+            </div>
+
+            <aside class="calc-side">
+                <div class="content-card">
+                    <h2>功能说明</h2>
+                    <p>本页面为自选的“工具实用类”页面，使用原生 JavaScript 实现，主要功能包括：</p>
+                    <ul>
+                        <li>加、减、乘、除四则运算与连续运算；</li>
+                        <li>小数点、正负号、百分比、删除末位与一键清空；</li>
+                        <li>除数为 0 时给出错误提示；</li>
+                        <li>自动保存最近的计算历史，可点击查看；</li>
+                        <li>支持物理键盘输入：数字、<kbd>+ - * /</kbd>、回车、退格与 <kbd>Esc</kbd>。</li>
+                    </ul>
+                </div>
+                <div class="content-card">
+                    <h2>计算历史</h2>
+                    <ul id="historyList" class="history-list">
+                        <li class="empty-tip" style="justify-content:center;color:var(--text-light);">暂无计算记录</li>
+                    </ul>
+                </div>
+                <div class="content-card calc-tip">
+                    <h2>所用知识点</h2>
+                    <p>第12章：<strong>函数、运算符、switch 分支、if 判断</strong>；
+                       第13章：<strong>DOM 获取元素、事件委托、createElement 动态添加节点、键盘事件</strong>；
+                       表现层使用 <strong>Grid 布局</strong>组织按键。</p>
+                    <p style="margin-top:12px;"><a href="index.html" class="btn btn-ghost btn-sm">← 返回首页</a></p>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-bottom" style="border-top:none;margin-top:0;padding-top:0;">
+            <p>&copy; 2026 章晓豪 24010101148 · 自选页面：简易计算器</p>
+        </div>
+    </footer>
+
+    <script src="js/calculator.js" defer></script>
+</body>
+</html>

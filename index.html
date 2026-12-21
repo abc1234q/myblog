@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>章晓豪的博客 - 首页</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-bar">
+            <a href="index.html" class="logo">晓豪<span>Blog</span></a>
+            <button class="nav-toggle" aria-label="菜单">☰</button>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html" class="active">首页</a></li>
+                    <li><a href="article.html">文章</a></li>
+                    <li><a href="about.html">关于我</a></li>
+                    <li><a href="calculator.html">计算器</a></li>
+                    <li><a href="login.html">管理员登录</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- 封面图：点击跳转到文章列表 -->
+        <section class="hero">
+            <a href="article.html">
+                <img src="assets/images/hero.svg" alt="博客封面：蓝色调的代码与城市插画">
+            </a>
+            <div class="hero-text">
+                <h1>你好，我是章晓豪</h1>
+                <p>一名计算机科学与技术专业的大三学生，在这里记录前端学习、项目实战与生活思考。</p>
+                <a href="article.html" class="btn">开始阅读 →</a>
+            </div>
+        </section>
+
+        <div class="layout-two-col">
+            <!-- 推荐文章 -->
+            <section>
+                <h2 class="section-title">推荐文章</h2>
+                <div class="card-grid">
+                    <article class="post-card">
+                        <a class="thumb" href="article-detail.html">
+                            <img src="assets/images/post1.svg" alt="JavaScript 学习笔记配图">
+                        </a>
+                        <div class="card-body">
+                            <h3><a href="article-detail.html">JavaScript  DOM 操作入门小结</a></h3>
+                            <p>从获取元素、修改文本到绑定事件，梳理原生 JS 操作页面的常用方法与常见坑。</p>
+                            <div class="post-meta">
+                                <time datetime="2026-12-10">2026-12-10</time>
+                                <span>浏览 1286</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="post-card">
+                        <a class="thumb" href="article-detail.html">
+                            <img src="assets/images/post2.svg" alt="CSS 布局配图">
+                        </a>
+                        <div class="card-body">
+                            <h3><a href="article-detail.html">Flex 与 Grid 布局到底怎么选</a></h3>
+                            <p>一维布局用 Flex，二维布局用 Grid。结合博客卡片与后台仪表盘实例对比两者。</p>
+                            <div class="post-meta">
+                                <time datetime="2026-12-05">2026-12-05</time>
+                                <span>浏览 982</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="post-card">
+                        <a class="thumb" href="article-detail.html">
+                            <img src="assets/images/post3.svg" alt="响应式设计配图">
+                        </a>
+                        <div class="card-body">
+                            <h3><a href="article-detail.html">移动端响应式适配实践</a></h3>
+                            <p>viewport、媒体查询与 auto-fit 自适应卡片，让同一个页面在手机和电脑上都好看。</p>
+                            <div class="post-meta">
+                                <time datetime="2026-11-28">2026-11-28</time>
+                                <span>浏览 764</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 侧栏 -->
+            <aside>
+                <div class="widget">
+                    <h3>文章分类</h3>
+                    <ul class="category-list">
+                        <li><a href="article.html#js">JavaScript</a></li>
+                        <li><a href="article.html#css">CSS 布局</a></li>
+                        <li><a href="article.html#html">HTML5 基础</a></li>
+                        <li><a href="article.html#life">生活随笔</a></li>
+                    </ul>
+                </div>
+                <div class="widget">
+                    <h3>热门排行</h3>
+                    <ol class="rank-list">
+                        <li><a href="article-detail.html">DOM 操作入门小结</a></li>
+                        <li><a href="article-detail.html">Flex 与 Grid 怎么选</a></li>
+                        <li><a href="article-detail.html">响应式适配实践</a></li>
+                        <li><a href="article-detail.html">表单校验全记录</a></li>
+                    </ol>
+                </div>
+                <div class="widget">
+                    <h3>标签云</h3>
+                    <div class="tag-cloud">
+                        <a href="#">HTML5</a>
+                        <a href="#">CSS3</a>
+                        <a href="#">JavaScript</a>
+                        <a href="#">Flex</a>
+                        <a href="#">Grid</a>
+                        <a href="#">响应式</a>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>晓豪 Blog</h3>
+                <p>记录前端学习路上的每一步。</p>
+            </div>
+            <div>
+                <h3>友情链接</h3>
+                <p><a href="https://developer.mozilla.org/zh-CN/" target="_blank" rel="noopener">MDN Web 文档</a></p>
+                <p><a href="https://www.runoob.com/" target="_blank" rel="noopener">菜鸟教程</a></p>
+            </div>
+            <div>
+                <h3>管理入口</h3>
+                <p><a href="login.html">管理员登录</a></p>
+                <p><a href="admin.html">后台管理</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 章晓豪 24010101148 · 《Web前端开发》期末大作业 · 仅供学习使用</p>
+        </div>
+    </footer>
+
+    <button class="back-top" aria-label="返回顶部">↑</button>
+    <script src="js/main.js" defer></script>
+</body>
+</html>

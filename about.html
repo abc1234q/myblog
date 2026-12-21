@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我 - 晓豪Blog</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-bar">
+            <a href="index.html" class="logo">晓豪<span>Blog</span></a>
+            <button class="nav-toggle" aria-label="菜单">☰</button>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="article.html">文章</a></li>
+                    <li><a href="about.html" class="active">关于我</a></li>
+                    <li><a href="calculator.html">计算器</a></li>
+                    <li><a href="login.html">管理员登录</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-banner">
+            <h1>关于我</h1>
+            <p>了解我的基本信息、教育经历与联系方式。</p>
+        </section>
+
+        <!-- 页内锚点目录 -->
+        <nav class="anchor-toc">
+            <a href="#base">基本信息</a>
+            <a href="#edu">教育经历</a>
+            <a href="#contact">联系方式</a>
+        </nav>
+
+        <section class="content-card" id="base">
+            <div class="about-hero">
+                <img class="avatar" src="assets/images/avatar.svg" alt="章晓豪的卡通头像">
+                <div class="intro">
+                    <h2>章晓豪</h2>
+                    <p>你好！我是一名<strong>计算机科学与技术专业</strong>的本科生，目前读大三。</p>
+                    <p>我正在学习 <em>Web 前端开发</em>，熟悉 HTML5、CSS3 与原生 JavaScript，
+                        也在接触 MySQL、嵌入式与数据挖掘。<del>曾经以为背会标签就能写页面</del>，
+                        <ins>现在更重视结构、表现与行为的分离</ins>。</p>
+                    <p>课余时间我喜欢做小项目、刷算法题，并为考研继续努力。</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-card" id="edu">
+            <h2>教育经历</h2>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>时间</th>
+                        <th>学校</th>
+                        <th>专业</th>
+                        <th>主要课程</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2024.09 — 至今</td>
+                        <td>芜湖学院</td>
+                        <td>计算机科学与技术</td>
+                        <td>Web 前端开发、数据结构、数据库原理、计算机组成原理</td>
+                    </tr>
+                </tbody>
+            </table>
+            <hr style="border:none;border-top:1px solid var(--border);margin:20px 0;">
+            <p>学习格言：<q>多写、多调、多总结，代码是敲会的不是看会的。</q></p>
+        </section>
+
+        <section class="content-card" id="contact">
+            <h2>联系方式</h2>
+            <address style="font-style:normal;line-height:2;">
+                邮箱：<a href="mailto:24010101148@example.edu.cn">24010101148@example.edu.cn</a><br>
+                GitHub：<a href="https://github.com/" target="_blank" rel="noopener">github.com/zhangxiaohao</a><br>
+                地址：安徽省芜湖市
+            </address>
+            <p style="margin-top:16px;">本页面内容版权所有 &copy; 2026 章晓豪，转载请注明出处。</p>
+            <p><a href="#top" class="btn btn-ghost btn-sm">回到顶部</a></p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div><h3>晓豪 Blog</h3><p>记录前端学习路上的每一步。</p></div>
+            <div><h3>管理入口</h3><p><a href="login.html">管理员登录</a></p><p><a href="admin.html">后台管理</a></p></div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 章晓豪 24010101148 · 《Web前端开发》期末大作业</p>
+        </div>
+    </footer>
+
+    <button class="back-top" aria-label="返回顶部">↑</button>
+    <script src="js/main.js" defer></script>
+</body>
+</html>

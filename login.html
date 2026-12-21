@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>管理员登录 - 晓豪Blog</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-bar">
+            <a href="index.html" class="logo">晓豪<span>Blog</span></a>
+            <button class="nav-toggle" aria-label="菜单">☰</button>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="article.html">文章</a></li>
+                    <li><a href="about.html">关于我</a></li>
+                    <li><a href="calculator.html">计算器</a></li>
+                    <li><a href="login.html" class="active">登录</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="auth-wrap">
+        <div class="auth-card">
+            <h1>管理员登录</h1>
+            <p class="sub">登录后可管理文章与发布新内容</p>
+
+            <form id="loginForm" name="loginForm" action="admin.html" method="post" novalidate>
+                <div class="form-group">
+                    <label for="username">用户名</label>
+                    <input type="text" id="username" name="username" class="form-control"
+                           placeholder="请输入管理员用户名" required autocomplete="username">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">密码</label>
+                    <input type="password" id="password" name="password" class="form-control"
+                           placeholder="请输入密码（至少 6 位）" required autocomplete="current-password">
+                </div>
+
+                <div class="form-inline">
+                    <label for="remember">
+                        <input type="checkbox" id="remember" name="remember" checked>
+                        记住我
+                    </label>
+                    <a href="#">忘记密码？</a>
+                </div>
+
+                <p id="loginError" class="error-msg"></p>
+
+                <button type="submit" class="btn">登 录</button>
+                <button type="reset" class="btn btn-ghost" style="margin-top:12px;">重 置</button>
+            </form>
+
+            <p class="form-tip">演示账号：<strong>admin</strong>　密码：<strong>123456</strong></p>
+            <p class="form-tip"><a href="index.html">← 返回首页</a></p>
+        </div>
+    </main>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>后台管理 - 晓豪Blog</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="admin">
+    <div class="admin-layout">
+        <!-- 侧边导航 -->
+        <aside class="admin-sidebar">
+            <div class="brand">晓豪后台</div>
+            <a href="admin.html" class="active">📊 仪表盘</a>
+            <a href="publish.html">✍️ 发布文章</a>
+            <a href="article.html" target="_blank">🌐 查看博客</a>
+            <a href="index.html">🏠 返回首页</a>
+            <a href="login.html">🚪 退出登录</a>
+        </aside>
+
+        <!-- 顶部栏 -->
+        <header class="admin-header">
+            <strong>文章管理仪表盘</strong>
+            <div>
+                <span>欢迎，admin　|　页面将在 <span id="countdown" class="countdown">30 秒</span> 后刷新</span>
+                <button id="restartTimer" class="btn btn-ghost btn-sm" type="button">重新计时</button>
+            </div>
+        </header>
+
+        <!-- 主内容 -->
+        <main class="admin-main">
+            <section class="stat-grid">
+                <div class="stat-card"><div class="num">8</div><div class="label">文章总数</div></div>
+                <div class="stat-card"><div class="num">5,629</div><div class="label">总浏览量</div></div>
+                <div class="stat-card"><div class="num">126</div><div class="label">评论数</div></div>
+                <div class="stat-card"><div class="num">32</div><div class="label">标签数</div></div>
+            </section>
+
+            <section class="content-card">
+                <div class="toolbar">
+                    <label>
+                        <input type="checkbox" id="selectAll"> 全选
+                    </label>
+                    <button id="invertBtn" class="btn btn-ghost btn-sm" type="button">反选</button>
+                    <button id="batchDelete" class="btn btn-danger btn-sm" type="button">批量删除</button>
+                    <span class="spacer"></span>
+                    <button id="openPublish" class="btn btn-sm" type="button">＋ 发布文章（新窗口）</button>
+                </div>
+
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th style="width:46px;">选择</th>
+                            <th>编号</th>
+                            <th>标题</th>
+                            <th>分类</th>
+                            <th>日期</th>
+                            <th>浏览量</th>
+                            <th>操作</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><input type="checkbox" name="articleCheck" value="1"></td>
+                            <td>1</td>
+                            <td style="text-align:left;">JavaScript DOM 操作入门小结</td>
+                            <td>JavaScript</td>
+                            <td>2026-12-10</td>
+                            <td>1286</td>
+                            <td><a href="publish.html">编辑</a> / <a href="#">删除</a></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox" name="articleCheck" value="2"></td>
+                            <td>2</td>
+                            <td style="text-align:left;">Flex 与 Grid 布局到底怎么选</td>
+                            <td>CSS</td>
+                            <td>2026-12-05</td>
+                            <td>982</td>
+                            <td><a href="publish.html">编辑</a> / <a href="#">删除</a></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox" name="articleCheck" value="3"></td>
+                            <td>3</td>
+                            <td style="text-align:left;">移动端响应式适配实践</td>
+                            <td>CSS</td>
+                            <td>2026-11-28</td>
+                            <td>764</td>
+                            <td><a href="publish.html">编辑</a> / <a href="#">删除</a></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox" name="articleCheck" value="4"></td>
+                            <td>4</td>
+                            <td style="text-align:left;">表单校验与字数统计实现</td>
+                            <td>JavaScript</td>
+                            <td>2026-11-20</td>
+                            <td>655</td>
+                            <td><a href="publish.html">编辑</a> / <a href="#">删除</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+
+        <footer class="admin-footer">
+            &copy; 2026 章晓豪 24010101148 · 后台管理页面（前端模拟）
+        </footer>
+    </div>
+
+    <div id="toast" class="toast"></div>
+    <script src="js/main.js" defer></script>
+</body>
+</html>
