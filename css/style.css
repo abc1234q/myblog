@@ -1,6 +1,6 @@
 /* ============================================================
    个人博客系统 全站样式表 style.css
-   作者：章晓豪  学号：24010101148  班级：2024级计科4班
+   作者：张三  公开版本已隐藏学号与班级信息
    说明：所有页面通过 <link> 引入本文件，体现“结构—表现—行为”分离
    ============================================================ */
 
@@ -1134,3 +1134,450 @@ textarea.form-control {
     .page-banner { padding: 26px 22px; }
     .calc-display { font-size: 32px; }
 }
+
+/* ===== 清爽休闲主题覆盖（公开版） ===== */
+:root {
+    --primary: #14b8a6;
+    --primary-dark: #0f766e;
+    --primary-light: #dcfaf2;
+    --accent: #fbbf24;
+    --text: #243447;
+    --text-light: #6b7c8f;
+    --bg: #f6fbf8;
+    --card-bg: rgba(255, 255, 255, .86);
+    --border: #e1f1ea;
+    --danger: #fb7185;
+    --success: #34d399;
+    --radius: 22px;
+    --shadow: 0 12px 34px rgba(20, 120, 105, .09);
+    --shadow-hover: 0 22px 46px rgba(14, 165, 233, .18);
+}
+
+html { color-scheme: light; }
+
+body {
+    color: var(--text);
+    background:
+        radial-gradient(circle at 6% -10%, rgba(125, 211, 252, .34), transparent 31%),
+        radial-gradient(circle at 96% -4%, rgba(110, 231, 183, .34), transparent 30%),
+        radial-gradient(circle at 50% 108%, rgba(253, 230, 138, .22), transparent 34%),
+        linear-gradient(180deg, #f7fcf9 0%, #f3f9ff 52%, #fffaf2 100%);
+    background-attachment: fixed;
+}
+
+::selection { background: #99f6e4; color: #134e4a; }
+
+a { color: #0d9488; }
+a:hover { color: #0369a1; }
+
+.container { width: min(1160px, 92%); }
+
+/* 导航：半透明果冻感 */
+.site-header {
+    background: rgba(255, 255, 255, .72);
+    border-bottom: 1px solid rgba(220, 240, 233, .82);
+    backdrop-filter: blur(18px);
+}
+
+.nav-bar { height: 70px; }
+
+.logo {
+    color: #0f766e;
+    font-size: 23px;
+    letter-spacing: .4px;
+}
+
+.logo span {
+    background: linear-gradient(135deg, #2dd4bf, #38bdf8);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.nav-list a {
+    padding: 9px 17px;
+    border-radius: 999px;
+    transition: transform .18s ease, background .18s ease, color .18s ease, box-shadow .18s ease;
+}
+
+.nav-list a:hover {
+    background: #e0f7f1;
+    color: #0f766e;
+    transform: translateY(-1px);
+}
+
+.nav-list a.active {
+    background: linear-gradient(135deg, #2dd4bf, #38bdf8);
+    color: #fff;
+    box-shadow: 0 10px 22px rgba(45, 212, 191, .26);
+}
+
+.nav-toggle { color: #0f766e; }
+
+/* 按钮：圆润、轻阴影 */
+.btn {
+    border-radius: 999px;
+    padding: 11px 24px;
+    background: linear-gradient(135deg, #2dd4bf, #38bdf8);
+    box-shadow: 0 12px 22px rgba(45, 212, 191, .22);
+    font-weight: 600;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #14b8a6, #0ea5e9);
+    transform: translateY(-2px);
+    box-shadow: 0 16px 30px rgba(14, 165, 233, .24);
+}
+
+.btn-ghost {
+    background: rgba(255, 255, 255, .72);
+    color: #0f766e;
+    border: 1.5px solid #99f6e4;
+    box-shadow: none;
+}
+
+.btn-ghost:hover {
+    background: #ecfdf5;
+    color: #0f766e;
+    border-color: #5eead4;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #fb7185, #f43f5e);
+    box-shadow: 0 12px 22px rgba(244, 63, 94, .18);
+}
+
+.btn-sm { padding: 7px 15px; }
+
+/* 首页封面 */
+.hero {
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, .82);
+    box-shadow: 0 26px 64px rgba(15, 118, 110, .16);
+}
+
+.hero img { height: 380px; }
+
+.hero-text {
+    padding: 0 7%;
+    background: linear-gradient(100deg, rgba(15, 118, 110, .80) 0%, rgba(14, 165, 233, .34) 56%, rgba(255, 255, 255, .06) 100%);
+}
+
+.hero-text h1 {
+    font-size: clamp(30px, 4vw, 42px);
+    letter-spacing: .5px;
+    text-shadow: 0 5px 20px rgba(0, 0, 0, .18);
+}
+
+.hero-text p { text-shadow: 0 2px 10px rgba(0, 0, 0, .16); }
+
+.hero-text .btn {
+    background: linear-gradient(135deg, #fde68a, #fb923c);
+    color: #7c2d12;
+    box-shadow: 0 14px 28px rgba(251, 146, 60, .28);
+}
+
+.hero-text .btn:hover {
+    background: linear-gradient(135deg, #fcd34d, #f97316);
+}
+
+/* 标题与卡片 */
+.section-title {
+    margin: 30px 0 20px;
+    padding-left: 0;
+    border-left: none;
+    font-size: 26px;
+    letter-spacing: .3px;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 58px;
+    height: 5px;
+    margin-top: 9px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #5eead4, #7dd3fc, #fde68a);
+}
+
+.post-card,
+.widget,
+.content-card,
+.article-detail,
+.auth-card {
+    background: var(--card-bg);
+    border: 1px solid rgba(220, 240, 233, .92);
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(12px);
+}
+
+.post-card { transition: transform .22s ease, box-shadow .22s ease; }
+
+.post-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-hover);
+}
+
+.post-card .thumb { background: #e0f2fe; }
+.post-card h3 a { color: #173b3a; }
+.post-card h3 a:hover { color: #0f766e; }
+
+.widget h3 {
+    border-bottom: 2px solid #d9f7ef;
+    color: #123c3a;
+}
+
+.widget li { border-bottom-color: #edf7f3; }
+
+.tag-cloud a {
+    background: #e0f7f1;
+    color: #0f766e;
+    transition: transform .16s ease, background .16s ease, color .16s ease;
+}
+
+.tag-cloud a:hover {
+    background: linear-gradient(135deg, #2dd4bf, #38bdf8);
+    color: #fff;
+    transform: translateY(-1px);
+}
+
+/* 横幅 */
+.page-banner {
+    position: relative;
+    overflow: hidden;
+    padding: 42px 42px;
+    border-radius: 28px;
+    background: linear-gradient(120deg, rgba(20, 184, 166, .94), rgba(56, 189, 248, .90));
+    box-shadow: 0 22px 48px rgba(14, 165, 233, .20);
+}
+
+.page-banner::after {
+    content: "";
+    position: absolute;
+    width: 230px;
+    height: 230px;
+    right: -76px;
+    top: -104px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .16);
+}
+
+.page-banner h1,
+.page-banner p { position: relative; z-index: 1; }
+
+/* 页脚 */
+.site-footer {
+    margin-top: 44px;
+    border-radius: 32px 32px 0 0;
+    background: linear-gradient(135deg, #0f766e 0%, #0369a1 100%);
+    color: #d8f6ef;
+}
+
+.site-footer h3 { color: #fff; }
+.site-footer a { color: #c7f3ea; }
+.site-footer a:hover { color: #fff; }
+.footer-bottom { border-top-color: rgba(255, 255, 255, .14); }
+
+.back-top {
+    background: linear-gradient(135deg, #2dd4bf, #38bdf8);
+    box-shadow: 0 14px 28px rgba(14, 165, 233, .28);
+}
+
+/* 文章、表格与引用 */
+.content-card h2,
+.article-detail h2,
+.auth-card h1 { color: #0f766e; }
+
+.data-table th,
+.data-table thead th {
+    background: linear-gradient(135deg, #2dd4bf, #38bdf8);
+}
+
+.data-table th:first-child { border-top-left-radius: 14px; }
+.data-table th:last-child { border-top-right-radius: 14px; }
+.data-table td { border-color: #e5f3ee; }
+.data-table tbody tr:nth-child(even) { background: #f3fbf8; }
+.data-table tbody tr:hover { background: #e0f7f1; }
+
+.article-detail blockquote {
+    border-left-color: #2dd4bf;
+    background: #f0fdfa;
+    color: #134e4a;
+}
+
+details.summary-box {
+    background: #ecfdf5;
+    border: 1px solid #d1fae5;
+}
+
+details.summary-box summary { color: #0f766e; }
+
+mark { background: #fde68a; border-radius: 6px; }
+
+.media-box {
+    background: linear-gradient(135deg, #103b3a, #12324a);
+    border: 1px solid rgba(255, 255, 255, .08);
+    border-radius: 22px;
+    box-shadow: 0 18px 38px rgba(15, 23, 42, .18);
+}
+
+.anchor-toc a {
+    background: rgba(255, 255, 255, .76);
+    border-color: #dcefe8;
+}
+
+.anchor-toc a:hover {
+    border-color: #5eead4;
+    background: #f0fdfa;
+}
+
+.avatar {
+    border: 7px solid #fff;
+    box-shadow: 0 18px 38px rgba(15, 118, 110, .18);
+}
+
+/* 表单 */
+.form-control {
+    border-color: #dcebe5;
+    background: rgba(255, 255, 255, .92);
+}
+
+.form-control:focus {
+    border-color: #2dd4bf;
+    box-shadow: 0 0 0 4px rgba(45, 212, 191, .15);
+}
+
+.auth-card { box-shadow: 0 24px 60px rgba(15, 118, 110, .14); }
+
+/* 后台 */
+.admin-layout {
+    border: 1px solid #dff1eb;
+    box-shadow: 0 24px 60px rgba(15, 118, 110, .13);
+}
+
+.admin-sidebar {
+    background: linear-gradient(180deg, #0f766e, #0369a1);
+    color: #d8f6ef;
+}
+
+.admin-sidebar a { color: #c7f3ea; }
+
+.admin-sidebar a:hover,
+.admin-sidebar a.active {
+    background: rgba(255, 255, 255, .12);
+    border-left-color: #fde68a;
+}
+
+.stat-card {
+    border-top-width: 5px;
+    border-radius: 20px;
+    transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+}
+
+.toast {
+    background: linear-gradient(135deg, #34d399, #14b8a6);
+    box-shadow: 0 16px 34px rgba(20, 184, 166, .28);
+}
+
+.countdown { color: #0f766e; }
+
+/* 计算器：浅色果冻按键 */
+.calculator {
+    background: rgba(255, 255, 255, .92);
+    border: 1px solid #d9f3ec;
+    box-shadow: 0 26px 64px rgba(15, 118, 110, .18);
+}
+
+.calc-screen {
+    background: linear-gradient(135deg, #0f766e, #075985);
+    box-shadow: inset 0 2px 10px rgba(0, 0, 0, .16);
+}
+
+.calc-history { color: #bdeee4; }
+.calc-display { color: #fff; }
+
+.calc-keys button {
+    background: #edf9f5;
+    color: #134e4a;
+    box-shadow: 0 4px 0 #d4ede5;
+    font-weight: 600;
+}
+
+.calc-keys button:hover {
+    filter: none;
+    background: #dff7f0;
+    transform: translateY(-1px);
+}
+
+.calc-keys button:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 #d4ede5;
+}
+
+.calc-keys .op {
+    background: #e0f2fe;
+    color: #0369a1;
+    box-shadow: 0 4px 0 #c7e7fb;
+}
+
+.calc-keys .fn {
+    background: #fef3c7;
+    color: #92400e;
+    box-shadow: 0 4px 0 #f3df9f;
+}
+
+.calc-keys .equals {
+    background: linear-gradient(135deg, #2dd4bf, #38bdf8);
+    color: #fff;
+    box-shadow: 0 4px 0 #0ea5b7;
+}
+
+.calc-tip kbd {
+    background: #ecfdf5;
+    border-color: #99f6e4;
+}
+
+.history-list .res { color: #0f766e; }
+
+/* 轻微入场动效 */
+@keyframes relax-rise {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.hero,
+.page-banner,
+.content-card,
+.article-detail,
+.post-card,
+.widget,
+.auth-card,
+.calculator,
+.admin-layout {
+    animation: relax-rise .55s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+@media (max-width: 640px) {
+    .nav-list {
+        background: rgba(255, 255, 255, .96);
+        border: 1px solid var(--border);
+        border-radius: 0 0 22px 22px;
+    }
+    .hero img { height: 250px; }
+    .page-banner { padding: 28px 24px; }
+}
+/* ===== 主题覆盖结束 ===== */
