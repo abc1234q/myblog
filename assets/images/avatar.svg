@@ -11,5 +11,5 @@
   <circle cx="228" cy="162" r="8" fill="#1f2937"/>
   <path d="M172 196 q28 24 56 0" stroke="#b45309" stroke-width="7" fill="none" stroke-linecap="round"/>
   <path d="M90 360 q10 -96 110 -96 q100 0 110 96z" fill="#ffffff"/>
-  <text x="200" y="350" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="30" font-weight="700" fill="#4f46e5">章晓豪</text>
+  <text x="200" y="350" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="30" font-weight="700" fill="#0f766e">张三</text>
 </svg>
